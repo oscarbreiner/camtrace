@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "camtrace"
+version = "0.1.0"
+description = "CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "opencv-python-headless", "open3d", "pillow", "trimesh"]
+
+[tool.setuptools.packages.find]
+include = ["camtrace*"]

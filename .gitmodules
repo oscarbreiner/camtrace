@@ -1,0 +1,15 @@
+[submodule "third_party/TRELLIS"]
+	path = third_party/TRELLIS
+	url = https://github.com/microsoft/TRELLIS.git
+[submodule "third_party/Amodal3R"]
+	path = third_party/Amodal3R
+	url = https://github.com/Sm0kyWu/Amodal3R.git
+[submodule "third_party/Hi3DGen"]
+	path = third_party/Hi3DGen
+	url = https://github.com/Stable-X/Hi3DGen.git
+[submodule "third_party/TRELLIS.2"]
+	path = third_party/TRELLIS.2
+	url = https://github.com/microsoft/TRELLIS.2.git
+[submodule "third_party/sam-3d-objects"]
+	path = third_party/sam-3d-objects
+	url = https://github.com/facebookresearch/sam-3d-objects.git
